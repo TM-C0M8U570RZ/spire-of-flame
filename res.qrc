@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/romfs">
+        <file>fake.png</file>
+    </qresource>
+</RCC>
